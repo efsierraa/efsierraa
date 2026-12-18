@@ -25,7 +25,7 @@ Senior Data Scientist specializing in **signal processing** and **machine learni
 - 🔭 Currently working at **MaintainX** on predictive maintenance & bearing fault detection pipelines.
 - 🎓 Adjunct Fellow at **Victoria University**, Melbourne — Kalman filters for drivetrain vibration separation.
 - 🧠 Background in vibroacoustic analysis, spectral methods, and ML-based fault classification.
-- 🌍 Based in Ibagué, Colombia — previously worked in France, Australia, Brazil, and the USA.
+- 🌍 Based in Ibagué, Colombia — previously worked in France, Australia, Brazil.
 - 🗣️ Spanish (native), English (advanced), French (intermediate).
 - 📫 Reach me at **efsierraa@gmail.com** or any of my social links above.
 - 📝 Check out my publications on [Google Scholar](https://scholar.google.com/citations?user=LPphkn0AAAAJ&hl=en&authuser=1).
